@@ -1,6 +1,6 @@
 {
   "name": "rpip-diff-tracker",
-  "version": "0.5.0",
+  "version": "0.6.1",
   "type": "module",
   "description": "Governance proposal status-diff parser and RSS feed generator",
   "scripts": {
